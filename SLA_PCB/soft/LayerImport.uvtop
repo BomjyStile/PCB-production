@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<OperationLayerImport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <LayerRangeSelection>None</LayerRangeSelection>
+  <LayerIndexStart>0</LayerIndexStart>
+  <LayerIndexEnd>0</LayerIndexEnd>
+  <ProfileIsDefault>false</ProfileIsDefault>
+  <ImportType>Replace</ImportType>
+  <StartLayerIndex>0</StartLayerIndex>
+  <ExtendBeyondLayerCount>true</ExtendBeyondLayerCount>
+  <DiscardUnmodifiedLayers>false</DiscardUnmodifiedLayers>
+  <StackMargin>50</StackMargin>
+  <Files>
+    <GenericFileRepresentation>
+      <FilePath>temp_img.png</FilePath>
+    </GenericFileRepresentation>
+  </Files>
+</OperationLayerImport>
