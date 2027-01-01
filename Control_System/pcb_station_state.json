@@ -1,0 +1,51 @@
+{
+  "last_folder": "D:/projects/order_pcb/CS test",
+  "milling": {
+    "tools": [
+      {
+        "diameter": 0.8,
+        "feed_per_mm": 100.0
+      },
+      {
+        "diameter": 1.5,
+        "feed_per_mm": 150.0
+      }
+    ],
+    "depth": 1.8,
+    "safe_z": 3.0,
+    "spindle": 10000,
+    "travel_feed": 300.0,
+    "feed": null,
+    "layer": 0.6,
+    "multipass": true,
+    "margin": 0.0,
+    "tabs": 0,
+    "tab_width": 1.5,
+    "clear_pockets": true
+  },
+  "drilling": {
+    "tools": [
+      {
+        "diameter": 0.7,
+        "max_plunge": 100.0,
+        "max_feed": 100.0
+      },
+      {
+        "diameter": 0.8,
+        "max_plunge": 100.0,
+        "max_feed": 100.0
+      },
+      {
+        "diameter": 1.0,
+        "max_plunge": 150.0,
+        "max_feed": 150.0
+      }
+    ],
+    "depth": 1.8,
+    "safe_z": 3.0,
+    "spindle": 10000,
+    "travel_feed": 300.0,
+    "feed": null,
+    "layer": 0.3
+  }
+}
